@@ -1,16 +1,5 @@
 **Updated 9/9/22**
 
-- [Personal PyScript Projects](#personal-pyscript-projects)
-  * [Projects](#projects)
-  * [Blog Posts](#blog-posts)
-- [PyScript Core Projects](#pyscript-core-projects)
-  * [Open PR's](#open-pr-s)
-  * [Open Issues](#open-issues)
-  * [Conversations](#conversations)
-  * [Interesting Issues](#interesting-issues)
-  * [Closed PR's/Issues](#closed-pr-s-issues)
-- [About Me](#about-me)
-
 # Personal PyScript Projects
 
 ## Projects
