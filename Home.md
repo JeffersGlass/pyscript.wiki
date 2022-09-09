@@ -1,4 +1,15 @@
-_Updated 9/9/22_
+**Updated 9/9/22**
+
+- [Personal PyScript Projects](#personal-pyscript-projects)
+  * [Projects](#projects)
+  * [Blog Posts](#blog-posts)
+- [PyScript Core Projects](#pyscript-core-projects)
+  * [Open PR's](#open-pr-s)
+  * [Open Issues](#open-issues)
+  * [Conversations](#conversations)
+  * [Interesting Issues](#interesting-issues)
+  * [Closed PR's/Issues](#closed-pr-s-issues)
+- [About Me](#about-me)
 
 # Personal PyScript Projects
 
@@ -61,3 +72,8 @@ _Updated 9/9/22_
   * Notes: After much excellent discussion, closed in favor of waiting on the runtime overhaul happening mid 2022, which will involve rethinking namespaces anyway
 * [PR #311 Provide Visible Error if <py-env> paths is used in a local HTML file](https://github.com/pyscript/pyscript/pull/311)
   * Status: Merged
+
+# About Me
+Certified [Honey Badger](https://community.anaconda.cloud/t/and-the-august-2022-honey-badgers-are-drumroll-please/35217)
+
+![honeybadger_small](https://user-images.githubusercontent.com/1931111/189414236-5e9e8e82-592c-4a18-abb9-e3638e3afbe0.jpg)
