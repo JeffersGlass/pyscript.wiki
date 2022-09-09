@@ -1,6 +1,30 @@
-# JeffersGlass PyScript Project Tracking.
-
 _Updated 9/9/22_
+
+# Personal PyScript Projects
+
+## Projects
+* [The 7 Guis in PyScript](https://jeff.glass/project/the-7-guis-pyscript/)
+* Rich in PyScript - In Progress
+* Live Python Object Viewer - In Progress
+
+## [Blog Posts](https://jeff.glass/tags/python/)
+* [Passing Objects between PyScript and JavaScript](https://jeff.glass/post/pyscript-js-functions/)
+* [SciKit Image Processing](https://jeff.glass/post/scikit-image-processing/)
+* [Uploading and Manipulating Images in PyScript](https://jeff.glass/post/pyscript-image-upload/)
+* [The 7 Guis PyScript - Explanations and Details](https://jeff.glass/post/7-guis-pyscript/)
+* [Intro to PyScript](https://jeff.glass/post/pyscript-intro/)
+* What's new in PyScript 2022.9?.1 - In Progress
+* Rich in PyScript - In Progress
+* Concurrency/Asyncio - In Progress
+* Why PyScript Can't Find Your Files - In Progress
+* File I/O In PyScript - In Progres
+* Common Issues for New PyScript Devs - In Progress
+* Creating Pyodide Packages - Exploring
+* Interactive Module Development Process - Exploring
+* The PyScript/Pyodide test process - early sketch
+
+
+# PyScript Core Projects
 
 ## Open PR's
 * [#753 Docs: How To Pass Objects between JavaScript and PyScript](https://github.com/pyscript/pyscript/pull/753)
@@ -27,6 +51,9 @@ _Updated 9/9/22_
 * [#751 async <py-script> tags are blocking the execution flow](https://github.com/pyscript/pyscript/issues/751)
 * [#712 No Python output if console.log() is called after Python code](https://github.com/pyscript/pyscript/issues/712)
 * [#546 PyScript should include version information](https://github.com/pyscript/pyscript/issues/546)
+
+## Interesting Issues
+* [#756 Add docs for opening/saving files](https://github.com/pyscript/pyscript/issues/756)
 
 ## Closed PR's/Issues
 * [PR #503 Namespaces Support ](https://github.com/pyscript/pyscript/pull/503)
