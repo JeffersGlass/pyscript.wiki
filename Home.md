@@ -3,6 +3,7 @@
 ## Conversations 
 
 ## Open PR's
+* [#715 Improve Detection of Scripts that Require Top Level Await](https://github.com/pyscript/pyscript/pull/715)
 
 ## Open Issues 
 
