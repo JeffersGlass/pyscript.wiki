@@ -13,6 +13,7 @@
 * [Uploading and Manipulating Images in PyScript](https://jeff.glass/post/pyscript-image-upload/)
 * [The 7 Guis PyScript - Explanations and Details](https://jeff.glass/post/7-guis-pyscript/)
 * [Intro to PyScript](https://jeff.glass/post/pyscript-intro/)
+* Python Dicts look like JavaScript Objects - Reform from twitter thread?
 * What's new in PyScript 2022.9?.1 - In Progress
 * Rich in PyScript - In Progress
 * Concurrency/Asyncio - In Progress
