@@ -28,8 +28,6 @@
 # PyScript Core Projects
 
 ## Open PR's
-* [#753 Docs: How To Pass Objects between JavaScript and PyScript](https://github.com/pyscript/pyscript/pull/753)
-  * Status: Ready to Merge
 * [#715 Improve Detection of Scripts that Require Top Level Await](https://github.com/pyscript/pyscript/pull/715)
   * Status: Waiting on Me
   * Todo: 
@@ -57,6 +55,8 @@
 * [#756 Add docs for opening/saving files](https://github.com/pyscript/pyscript/issues/756)
 
 ## Closed PR's/Issues
+* [#753 Docs: How To Pass Objects between JavaScript and PyScript](https://github.com/pyscript/pyscript/pull/753)
+  * Status: Merged
 * [PR #503 Namespaces Support ](https://github.com/pyscript/pyscript/pull/503)
   * Status: Closed without Merging
   * Notes: After much excellent discussion, closed in favor of waiting on the runtime overhaul happening mid 2022, which will involve rethinking namespaces anyway
