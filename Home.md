@@ -36,10 +36,7 @@
     * Add tests
     * See if this interacts with any changes to async scripts per [#751](https://github.com/pyscript/pyscript/issues/751)
 * [#686 Execute pys-on* events when triggered, not at load](https://github.com/pyscript/pyscript/pull/686)
-  * Status: Waiting on Me
-  * Todo:
-    * Figure out why `todo` test is failing
-    * Figure out why `freedom` (toga) example is failing even with pys-on event behavior restored
+  * Status: Ready to Merge
 
 ## Open Issues 
 * [#714 Top-Level-Await Code Detection Misses Some Cases](https://github.com/pyscript/pyscript/issues/714) Issue attempting to be solved by #715 above
