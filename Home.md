@@ -5,6 +5,7 @@
 ## Projects
 * [The 7 Guis in PyScript](https://jeff.glass/project/the-7-guis-pyscript/)
 * Rich in PyScript - In Progress
+  * Subproject - cancelling ongoing async PyScript tasks. In progress. Branch `async-cancelling`
 * Live Python Object Viewer - In Progress
 
 ## [Blog Posts](https://jeff.glass/tags/python/)
