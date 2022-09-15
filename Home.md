@@ -35,12 +35,9 @@
     * Rebase with new runtime setup (done?)
     * Add tests
     * See if this interacts with any changes to async scripts per [#751](https://github.com/pyscript/pyscript/issues/751)
-* [#686 Execute pys-on* events when triggered, not at load](https://github.com/pyscript/pyscript/pull/686)
-  * Status: Ready to Merge
 
 ## Open Issues 
 * [#714 Top-Level-Await Code Detection Misses Some Cases](https://github.com/pyscript/pyscript/issues/714) Issue attempting to be solved by #715 above
-* [#685 event handler code is being executed at load time](https://github.com/pyscript/pyscript/issues/685) Issue attempting to be solved by #685 above
 * [#519 Add local package loading to \<py-env\>](https://github.com/pyscript/pyscript/issues/519)
 * [#502 Allow Users to Override stdin when loading Pyodide](https://github.com/pyscript/pyscript/issues/502)
 
@@ -55,6 +52,9 @@
 ## Closed PR's/Issues
 * [#753 Docs: How To Pass Objects between JavaScript and PyScript](https://github.com/pyscript/pyscript/pull/753)
   * Status: Merged
+* [#686 Execute pys-on* events when triggered, not at load](https://github.com/pyscript/pyscript/pull/686)
+  * Status: Merged
+* [#685 event handler code is being executed at load time](https://github.com/pyscript/pyscript/issues/685) Issue solved by #686
 * [PR #503 Namespaces Support ](https://github.com/pyscript/pyscript/pull/503)
   * Status: Closed without Merging
   * Notes: After much excellent discussion, closed in favor of waiting on the runtime overhaul happening mid 2022, which will involve rethinking namespaces anyway
