@@ -42,6 +42,7 @@
 * [#502 Allow Users to Override stdin when loading Pyodide](https://github.com/pyscript/pyscript/issues/502)
 
 ## Conversations 
+* [#769 Behavior of display() targets](https://github.com/pyscript/pyscript/issues/769)
 * [#751 async <py-script> tags are blocking the execution flow](https://github.com/pyscript/pyscript/issues/751)
 * [#712 No Python output if console.log() is called after Python code](https://github.com/pyscript/pyscript/issues/712)
 * [#546 PyScript should include version information](https://github.com/pyscript/pyscript/issues/546)
