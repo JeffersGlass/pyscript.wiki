@@ -37,7 +37,6 @@
     * See if this interacts with any changes to async scripts per [#751](https://github.com/pyscript/pyscript/issues/751)
 
 ## Open Issues 
-* [#714 Top-Level-Await Code Detection Misses Some Cases](https://github.com/pyscript/pyscript/issues/714) Issue attempting to be solved by #715 above
 * [#519 Add local package loading to \<py-env\>](https://github.com/pyscript/pyscript/issues/519)
 * [#502 Allow Users to Override stdin when loading Pyodide](https://github.com/pyscript/pyscript/issues/502)
 
@@ -53,6 +52,8 @@
 ## Closed PR's/Issues
 * [#753 Docs: How To Pass Objects between JavaScript and PyScript](https://github.com/pyscript/pyscript/pull/753)
   * Status: Merged
+* [#714 Top-Level-Await Code Detection Misses Some Cases](https://github.com/pyscript/pyscript/issues/714)
+  * Status: Closed (fixed by using runPythonAsync for all scripts)
 * [#686 Execute pys-on* events when triggered, not at load](https://github.com/pyscript/pyscript/pull/686)
   * Status: Merged
 * [#685 event handler code is being executed at load time](https://github.com/pyscript/pyscript/issues/685) Issue solved by #686
