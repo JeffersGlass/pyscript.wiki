@@ -4,11 +4,11 @@
 
 ## Projects
 * [The 7 Guis in PyScript](https://jeff.glass/project/the-7-guis-pyscript/)
-* Rich in PyScript - In Progress
-  * Subproject - cancelling ongoing async PyScript tasks. In progress. Branch `async-cancelling`
+* [Rich in PyScript](https://jeff.glass/project/richdemo/)
 * Live Python Object Viewer - In Progress
 
 ## [Blog Posts](https://jeff.glass/tags/python/)
+* [Monkeypatching Rich for Beautiful Terminals in Pyscript](https://jeff.glass/post/pyscript-rich/)
 * [Passing Objects between PyScript and JavaScript](https://jeff.glass/post/pyscript-js-functions/)
 * [SciKit Image Processing](https://jeff.glass/post/scikit-image-processing/)
 * [Uploading and Manipulating Images in PyScript](https://jeff.glass/post/pyscript-image-upload/)
@@ -16,7 +16,6 @@
 * [Intro to PyScript](https://jeff.glass/post/pyscript-intro/)
 * Python Dicts look like JavaScript Objects - Reform from twitter thread?
 * What's new in PyScript 2022.9?.1 - In Progress
-* Rich in PyScript - In Progress
 * Concurrency/Asyncio - In Progress
 * Why PyScript Can't Find Your Files - In Progress
 * File I/O In PyScript - In Progres
