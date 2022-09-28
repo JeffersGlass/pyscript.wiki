@@ -28,6 +28,7 @@
 # PyScript Core Projects
 
 ## Open PR's
+* Coming: PR to upgrade to Codemirror 6 based on  [codemirror-6 branch](https://github.com/JeffersGlass/pyscript/tree/codemirror-6). Also addresses [issue #531](https://github.com/pyscript/pyscript/issues/531)
 * [#715 Improve Detection of Scripts that Require Top Level Await](https://github.com/pyscript/pyscript/pull/715)
   * Status: Waiting on Me
   * Todo: 
