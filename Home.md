@@ -37,6 +37,7 @@
     * See if this interacts with any changes to async scripts per [#751](https://github.com/pyscript/pyscript/issues/751)
 
 ## Open Issues 
+* [Not All Browser Events are Represented in py-on* Events](https://github.com/pyscript/pyscript/issues/801)
 * [#519 Add local package loading to \<py-env\>](https://github.com/pyscript/pyscript/issues/519)
 * [#502 Allow Users to Override stdin when loading Pyodide](https://github.com/pyscript/pyscript/issues/502)
 
